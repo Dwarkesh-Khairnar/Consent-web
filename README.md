@@ -19,3 +19,9 @@ It is all commands for install all dependencies
 - ## Smtp server
     - Turbo smtp: not good for production
     - 
+
+# purpose
+        client --> Contract --> business    
+                       |
+                middel (App)
+                        
