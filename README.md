@@ -25,3 +25,4 @@ It is all commands for install all dependencies
                        |
                 middel (App)
                         
+- To create middle persona(app) that vitalness of contract 
