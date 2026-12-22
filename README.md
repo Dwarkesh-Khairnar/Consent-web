@@ -18,7 +18,7 @@ It is all commands for install all dependencies
     - Mogodb
 - ## Smtp server
     - Turbo smtp: not good for production
-    - 
+      
 
 # purpose
         client --> Contract --> business    
@@ -27,4 +27,4 @@ It is all commands for install all dependencies
                         
 - To create middle persona(app) that vitalness of contract 
 
-biasness need a person that proof of there contract so this application help for this condition 
+### - biasness need a person that proof of there contract so this application help for this condition 
